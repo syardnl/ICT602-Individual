@@ -1,0 +1,30 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Base.Theme.BillEstimator" parent="Theme.Material3.Light">
+        <item name="colorPrimary">@color/blue_primary</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorPrimaryContainer">@color/blue_container</item>
+        <item name="colorOnPrimaryContainer">@color/on_blue_container</item>
+        <item name="colorSecondary">@color/amber_accent</item>
+        <item name="colorOnSecondary">@color/on_amber</item>
+        <item name="colorSecondaryContainer">@color/amber_container</item>
+        <item name="colorOnSecondaryContainer">@color/on_amber</item>
+        <item name="colorTertiary">@color/amber_accent</item>
+        <item name="colorOnTertiary">@color/on_amber</item>
+        <item name="android:statusBarColor">@color/blue_primary_dark</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="actionBarStyle">@style/Widget.BillEstimator.ActionBar</item>
+        <item name="actionBarTheme">@style/ThemeOverlay.Material3.Dark.ActionBar</item>
+        <item name="android:forceDarkAllowed" tools:targetApi="q">false</item>
+    </style>
+
+    <style name="Theme.BillEstimator" parent="Base.Theme.BillEstimator" />
+
+    <style name="Widget.BillEstimator.ActionBar" parent="Widget.Material3.ActionBar.Solid">
+        <item name="background">@color/blue_primary</item>
+        <item name="titleTextStyle">@style/TextAppearance.BillEstimator.ActionBarTitle</item>
+    </style>
+
+    <style name="TextAppearance.BillEstimator.ActionBarTitle" parent="TextAppearance.Material3.ActionBar.Title">
+        <item name="android:textColor">@color/white</item>
+    </style>
+</resources>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="about_student_name">Amsyar Daniel Bin Amran</string>
+    <string name="about_student_id">2024282844</string>
+    <string name="about_course">ICT602 – Mobile Technology</string>
+    <string name="about_copyright_holder">Amsyar Daniel Bin Amran</string>
+    <string name="about_github_url" translatable="false">https://github.com/syardnl/ict602-individual</string>
+</resources>

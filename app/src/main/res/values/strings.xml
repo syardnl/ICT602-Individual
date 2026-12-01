@@ -1,0 +1,82 @@
+<resources>
+    <string name="app_name">Bill Estimator</string>
+
+    <string name="calculator_instruction">Pick the Month, enter your Usage and set a Rebate, then tap Calculate or Save.</string>
+    <string name="calculate">Calculate</string>
+    <string name="save">Save</string>
+    <string name="bill_saved">%1$s bill saved</string>
+    <string name="replace_bill_prompt">Replace the existing %1$s bill?</string>
+    <string name="replace">Replace</string>
+    <string name="cancel">Cancel</string>
+    <string name="bill_replaced">%1$s bill replaced</string>
+    <string name="bill_save_failed">The bill could not be saved</string>
+    <string name="results_heading">Your Bill</string>
+    <string name="total_charges_label">Total Charges</string>
+    <string name="final_cost_label">Final Cost</string>
+
+    <string name="month_label">Month</string>
+    <string name="usage_label">Usage (kWh)</string>
+    <string name="usage_placeholder">e.g. 250</string>
+    <string name="usage_helper">Whole kWh from 1 to 1000, e.g. 250</string>
+    <string name="usage_error_blank">Enter your Usage in kWh</string>
+    <string name="usage_error_out_of_range">Usage must be from %1$d to %2$d kWh</string>
+    <string name="rebate_label">Rebate</string>
+    <string name="rebate_percent">%1$d%%</string>
+
+    <string name="bill_history_title">Bill History</string>
+    <string name="bill_history_empty">No bills saved yet. Calculate one and tap Save.</string>
+
+    <string name="about_title">About</string>
+    <string name="about_photo_description">Photo of the student who made this app</string>
+    <string name="about_student_id_line">Student ID: %1$s</string>
+    <string name="about_copyright">© 2026 %1$s. All rights reserved.</string>
+    <string name="about_github_label">Source code on GitHub</string>
+
+    <string name="about_app_heading">What this app does</string>
+    <string name="about_app_description">Bill Estimator works out roughly what your electricity bill will be for a Month, before the real bill arrives. You enter how much electricity you used (your Usage, in kWh) and any Rebate, and the app shows the Total Charges and the Final Cost. You can save each result as a Bill, one per Month, and look back at it, change it or delete it later.</string>
+
+    <string name="about_tariff_heading">How a Bill is calculated</string>
+    <string name="about_tariff_description">Electricity is not charged at a single Rate. Your Usage is split into Blocks, and each Block has its own Rate (the cost per kWh). The more you use, the higher the Rate for the extra kWh:\n\n• Block 1: the first 200 kWh (1–200) at 21.8 sen per kWh\n• Block 2: the next 100 kWh (201–300) at 33.4 sen per kWh\n• Block 3: the next 300 kWh (301–600) at 51.6 sen per kWh\n• Block 4: the next 400 kWh (601–1000) at 54.6 sen per kWh\n\nTotal Charges add up the cost of every Block you reach. For example, 250 kWh is 200 kWh × 21.8 sen (RM 43.60) plus 50 kWh × 33.4 sen (RM 16.70), so Total Charges are RM 60.30.\n\nFinal Cost is Total Charges minus your Rebate. For example, a 5% Rebate on RM 60.30 takes off RM 3.015, leaving RM 57.285. Amounts are shown rounded to the nearest sen, so the Final Cost reads RM 57.29.</string>
+
+    <string name="about_guide_heading">How to use the app</string>
+
+    <string name="about_guide_calculator_heading">1. Calculator</string>
+    <string name="about_guide_calculator_steps">The Calculator is the first screen you see.\n\n1. Pick the Month from the Month list. It starts on the current month.\n2. Type your Usage in kWh in the Usage box. Use a whole number from 1 to 1000. If the box is empty or the number is out of range, a red message below the box tells you what to fix.\n3. Drag the Rebate slider to pick a Rebate from 0% to 5%. The percentage you picked is shown next to the slider.\n4. Tap Calculate. Your Total Charges and Final Cost appear under the buttons.\n5. If you change the Month, Usage or Rebate afterwards, the results disappear. Tap Calculate again to see the new results.</string>
+
+    <string name="about_guide_save_heading">2. Saving a Bill</string>
+    <string name="about_guide_save_steps">1. On the Calculator, fill in the Month, Usage and Rebate.\n2. Tap Save. You don\'t need to tap Calculate first: Save calculates the Bill and shows the results for you.\n3. A short message confirms that the Bill was saved.\n4. Each Month can have only one Bill. If the Month you picked already has a Bill, the app asks, for example, \"Replace the existing March bill?\". Tap Replace to overwrite the old Bill with the new one, or Cancel to keep the old Bill. If you cancel, nothing is saved and your inputs stay as they are, so you can pick another Month and save again.</string>
+
+    <string name="about_guide_history_heading">3. Bill History</string>
+    <string name="about_guide_history_steps">1. On the Calculator, tap the menu (⋮) at the top right of the title bar.\n2. Tap Bill History.\n3. Your saved Bills are listed from January to December, each showing its Month and Final Cost. If you haven\'t saved any Bills yet, a message tells you how to add one.\n4. Tap a Bill to open it in Bill Details.\n5. Tap the back arrow in the title bar to return to the Calculator.</string>
+
+    <string name="about_guide_details_heading">4. Bill Details: Update and Delete</string>
+    <string name="about_guide_details_steps">Bill Details shows one Bill in full: its Month, Usage, Rebate, Total Charges and Final Cost.\n\nTo change a Bill (Update):\n1. In Bill History, tap the Bill you want to change.\n2. Change the Month, Usage or Rebate. They work the same way as on the Calculator.\n3. Total Charges and Final Cost update as you type. You can\'t edit them directly, so they always match the inputs.\n4. Tap Update. If you moved the Bill to a Month that already has a Bill, the app asks, for example, \"Replace the existing March bill?\". Tap Replace to overwrite that other Bill, or Cancel to stay on Bill Details with your changes.\n5. The app returns to Bill History and shows a short message, for example \"March bill updated\".\n\nTo remove a Bill (Delete):\n1. In Bill History, tap the Bill you want to remove.\n2. Tap Delete.\n3. The app asks, for example, \"Delete the March bill?\". Tap Delete to remove it, or Cancel to keep it and stay on Bill Details.\n4. The app returns to Bill History, where the Bill is gone, and shows a short message, for example \"March bill deleted\". If it was your last Bill, Bill History shows its empty message again.\n\nTo leave without changing anything, press Back or tap the back arrow in the title bar without tapping Update. Your changes are thrown away and the saved Bill stays as it was.</string>
+
+    <string name="about_guide_about_heading">5. About</string>
+    <string name="about_guide_about_steps">1. On the Calculator, tap the menu (⋮) and then About to open this screen.\n2. Tap the GitHub link to see the app\'s source code in your browser.\n3. Tap the back arrow to return to the Calculator.</string>
+
+    <string name="bill_details_title">Bill Details</string>
+    <string name="bill_details_instruction">Change the Month, Usage or Rebate and tap Update, or tap Delete to remove this bill. Press Back to leave without saving.</string>
+    <string name="update">Update</string>
+    <string name="bill_updated">%1$s bill updated</string>
+    <string name="delete">Delete</string>
+    <string name="delete_bill_prompt">Delete the %1$s bill?</string>
+    <string name="bill_deleted">%1$s bill deleted</string>
+    <string name="bill_delete_failed">The bill could not be deleted</string>
+    <string name="bill_not_found">This bill no longer exists</string>
+
+    <string-array name="month_names">
+        <item>January</item>
+        <item>February</item>
+        <item>March</item>
+        <item>April</item>
+        <item>May</item>
+        <item>June</item>
+        <item>July</item>
+        <item>August</item>
+        <item>September</item>
+        <item>October</item>
+        <item>November</item>
+        <item>December</item>
+    </string-array>
+</resources>
